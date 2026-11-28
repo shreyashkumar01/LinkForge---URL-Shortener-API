@@ -1,0 +1,4 @@
+3 runs, local sandbox, single uvicorn worker, SQLite, 10,000 links, 4,000 requests, 16 client threads, 90% hot-set traffic
+run1: cache OFF 645 req/s p50 16.48 ms p95 32.06 | cache ON 772 req/s p50 10.71 ms p95 26.93 | +19.7% rps, -35.0% p50
+run2: cache OFF 642 req/s p50 16.64 ms p95 32.19 | cache ON 844 req/s p50 10.14 ms p95 24.76 | +31.5% rps, -39.1% p50
+run3: cache OFF 640 req/s p50 17.12 ms p95 34.82 | cache ON 740 req/s p50 10.39 ms p95 25.72 | +15.7% rps, -39.3% p50
